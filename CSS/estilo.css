@@ -1,0 +1,456 @@
+@charset "UTF-8";
+
+html{
+    scroll-behavior: smooth; /*rolagem suave*/
+    scroll-padding: 60px;  /*espaçamento do scroll para nao ficar no topo e pegar lugar do menu*/
+
+}
+
+
+.WRAPPER{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+
+}
+
+.tamanhologo{
+    width: 50%;
+
+}
+
+.boxLogo{
+    width: 5%;
+
+}
+
+.boxMenu{
+    background-color: rgb(0, 0, 0);
+    width: 90%;
+    border-radius: 30px;
+
+}
+
+
+
+
+        /* SECTION */
+
+
+section{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* viewpot height - altura 100% da tela */
+}
+
+            /*...........................................1......................................................*/
+
+#Comeco{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: baseline;
+
+}
+
+.boxCard{
+    width: 20%;
+    height: auto;
+    margin: 1%;
+    padding: 1%;
+    border-radius: 8%;
+    border: 1px solid rgb(92, 179, 255);
+
+}
+
+.tamanhoImg{
+    width: 100%;
+    height: 400px;
+    border-radius: 5%;
+
+}
+
+h1{
+    font-size: 1.5em;
+    text-align: center;
+    color: rgb(19, 47, 118);
+    
+}
+
+p{
+    text-align: center;
+    color: rgba(25, 44, 80, 0.782);
+}
+ 
+        /*..............................................2.....................................................*/
+
+#Meio{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.boxImgp{
+    width: 50%;
+    height: auto;
+    align-items: end;
+
+}
+
+.Imgp{
+    width: 80%;
+    height: 700px;
+
+}
+
+.boxTexto{
+    width: 50%;
+    height: auto;
+}
+
+h2{
+    font-size: 2.5em;
+    text-align: center;
+    color: rgb(19, 47, 118);
+}
+
+h3{
+    font-size: 1.2em;
+    text-align: center;
+    color: rgb(19, 47, 118);
+
+}
+
+        /*......................................................3...........................................................*/
+
+
+#Fim{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: baseline;
+
+}
+
+
+        /*...................................................................................................................*/
+
+
+
+
+
+
+
+
+            /*...........ZOOM............*/
+
+        
+.zoom {
+  transition: transform 0.3s ease; /* Suaviza o efeito */
+}
+
+.zoom:hover {
+  transform: scale(1.1); /* Aumenta 20% */
+}
+
+
+
+
+          /*............MENU FIXO.............*/
+
+ .Menu-fixo {
+            
+          
+            position: sticky; /*sticky faz com que um elemento fique fixo em uma posição na tela enquanto você rola a página*/
+            
+            top: 0px; /*para ele ficar no topo*/
+
+            z-index: 1000; /*empilhamento. Coloquei um número alto para garantir que ficará acima de todos*/
+            text-align: center;
+            padding: 10px 0; /*margens em cima e embaixo de 10px e zero nas laterais*/
+        }
+
+	   .Menu-fixo nav a {
+            margin: 0 15px; /*margens em cima e embaixo de 0px e 15 nas laterais*/
+            text-decoration: none;
+            color: #ffffff;
+           
+           
+        }
+
+
+nav{
+    max-width: 100%;/* largura maxima do dispositivo */
+    height: 50px;
+
+}
+
+nav ul{
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+    text-align: right;
+
+}
+
+nav ul li{
+    display: inline-block;
+    margin-right: 70px; /* distancia entre os botoes */
+
+
+}
+
+nav ul li a{
+    padding: 15px;
+    text-decoration: none;
+    color: #555555;
+    display: block;
+    text-align: center;
+    background-color: #000000;
+    border-radius: 10px;
+
+}
+ nav ul li a:hover {
+    background-color:#297aad;
+    transition: all .5s;
+    border-radius: 10px;
+
+ }
+
+ .boxrodape{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: antiquewhite;
+    width: 100%;
+    height: 50px;
+    background-color: #161009;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 0.8em;
+
+}
+
+
+
+
+.boxformulario{
+    width: 80%;
+    height: auto;
+    background-color: rgb(255, 255, 255);
+    
+}
+ 
+input{
+    border: none; /* retirei as bordas da caixa de texto*/
+    border-bottom: 2px solid #000000; 
+    border-radius: 10px;
+    outline: none;
+    padding: 8px 5px;
+    width: 80%;
+    font-size: 1.2em;
+    text-align: justify;
+
+}
+
+textarea{
+    border: none;
+    border-bottom: 2px solid #535252; 
+    border-radius: 10px;
+    outline: none;
+    padding: 8px 5px;
+    width: 80%;
+    font-size: 20px;
+    
+}
+
+form{
+    margin: auto;
+    background-color:rgb(227, 227, 227);
+    width: 50%;
+    border-radius: 30px;
+    padding:  30px 0px 30px 30px;
+     border: 1px solid rgb(146, 146, 146);
+}
+
+
+/*ANIMAÇAO DO BANNER ROTATIVO*/
+
+.BOXBANNERROTATIVO {
+      width: 100%; 
+      height: 700px; 
+      background-image: url('../IMAGENS/banner1.png'); 
+      background-size: cover; 
+      background-position: center;
+      transition: background-image 0.9s ease-in-out;
+      
+    }
+    .BOXBANNERROTATIVO:hover {
+      background-image: url('../IMAGENS/banner2.png'); 
+      
+     }
+
+
+
+       /*.............................breakpoints cor da tela INDEX.............................*/
+
+
+            @media (min-width: 576px){
+            body{
+                background-color: rgb(255, 255, 255);
+            }
+
+    }
+
+            @media (min-width: 768px){
+            body{
+                background-color: rgb(255, 255, 255);
+            }
+
+    }
+
+            @media (min-width: 992px){
+            body{
+                background-color: rgb(255, 255, 255);
+            }
+
+    }
+    
+            @media (min-width: 1200px){
+            body{
+                background-color: rgb(255, 255, 255);
+            }
+
+    }
+
+
+                /*breaking point tamanho das caixas INDEX...............................*/
+
+            @media screen and (min-width: 376px) {
+                      
+
+                
+              
+               .boxlogo{
+                    width: 30%;
+                    height: auto;
+                    text-align: center;
+                    background-color: rgb(255, 255, 255);
+
+                }
+
+                .boxCard{
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: center;
+                    width: 50%;
+                    height: auto;
+                    margin: 1%;
+
+                }
+
+
+  }
+             
+            
+
+            @media screen and (min-width: 576px){
+                
+                .boxCard{
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: center;
+                    width: 40%;
+                    height: auto;
+                    margin: 1%;
+
+                }
+
+                  .boxmenu{
+                    font-size: 1.5vw;
+                 
+                }
+
+                .boxlogo{
+                    width: 5%;
+
+                }
+
+                
+   
+    }
+            
+
+            @media screen and (min-width: 768px){
+                
+                .boxCard{
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: center;
+                    width: 45%;
+                    padding: 1%;
+                    margin-right: 10%;
+
+                }
+    
+    }
+
+
+             @media screen and (min-width: 992px){
+                
+                .boxCard{
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: center;
+                    width: 35%;
+                    padding: 1%;
+                    margin-right: 1%;
+
+                }
+
+                .boxlogo{
+                    width: 4%;
+                    height: auto;
+                    text-align: center;
+                    background-color: #ffffff;
+                    padding-left: 1%;
+                }
+                
+                .tamamanhologo{
+                    width: 100%;
+                    height: auto;
+
+                }
+
+
+    }
+
+
+             @media screen and (min-width: 1200px){
+                
+                .boxCard{
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: center;
+                    width: 20%;
+                    padding: 1%;
+                    margin-right: 1%;
+
+                }
+                
+    }
+
+
+
+
